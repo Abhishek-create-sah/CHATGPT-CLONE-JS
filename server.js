@@ -13,7 +13,6 @@ app.get('/', (req, res) => {
 
 app.post('/chat', async (req, res) => {
     const { message, threadId } = req.body;
-    // todo: validate above fields
 
     if (!message || !threadId) {
         res.status(400).json({ message: 'All fields are required!' });
